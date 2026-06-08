@@ -1,0 +1,4 @@
+PyQt6
+python-mpv
+requests
+keyring

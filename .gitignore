@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Runtime
+*.log
+app.log
+
+# Бинарник MPV — лежит локально, в репо не кладём (см. README)
+libmpv-2.dll
+*.dll
+
+# Профиль браузера / временные тестовые скрипты
+browser_profile/
+_test_*.py
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
